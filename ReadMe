@@ -1,0 +1,121 @@
+# 📝 React Notes App
+
+A simple notes application built with React. You can add, edit, delete, and search notes. All notes are saved in the browser so they stay even after you refresh the page.
+
+---
+
+## Features
+
+- Add new notes
+- Edit existing notes
+- Delete notes
+- Search through notes
+- Notes are saved in Local Storage
+
+---
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── Search.jsx
+│   ├── NoteList.jsx
+│   ├── Notes.jsx
+│   └── AddNote.jsx
+├── App.jsx
+└── App.css
+```
+
+---
+
+## Requirements
+
+Make sure you have these installed before you start:
+
+- [Node.js](https://nodejs.org/) (version 14 or above)
+- npm (comes with Node.js)
+
+---
+
+## Setup Instructions
+
+### 1. Clone the project
+
+```bash
+git clone https://github.com/your-username/react-notes-app.git
+```
+
+### 2. Go into the project folder
+
+```bash
+cd react-notes-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Install the icons library
+
+This app uses `react-icons` for the edit, delete, save, and cancel icons.
+
+```bash
+npm install react-icons
+```
+
+### 5. Start the app
+
+```bash
+npm start
+```
+
+The app will open in your browser at `http://localhost:3000`
+
+---
+
+## How to Use
+
+| Action      | How                                                        |
+|-------------|------------------------------------------------------------|
+| Add a note  | Type in the add note box and click Save                    |
+| Edit a note | Click the edit icon on the note, make changes, click  |
+| Delete a note | Click the delete icon on the note                     |
+| Search notes | Type in the search bar at the top                         |
+
+---
+
+## Local Storage
+
+Your notes are automatically saved in the browser's Local Storage. This means:
+
+- Notes stay after you close or refresh the browser
+- No backend or database is needed
+- Notes are saved only on your device
+
+---
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm start` | Runs the app in development mode |
+| `npm run build` | Builds the app for production |
+| `npm test` | Runs the test suite |
+
+---
+
+## Built With
+
+- [React](https://reactjs.org/)
+- [React Icons](https://react-icons.github.io/react-icons/)
+- CSS
+
+---
+
+## License
+
+This project is free to use for learning and personal projects.
