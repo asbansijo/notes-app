@@ -1,4 +1,3 @@
-import React, { use } from 'react'
 import { useState, useEffect, useRef } from "react";
 import NoteList from './components/NoteList';
 import Header from './components/Header';

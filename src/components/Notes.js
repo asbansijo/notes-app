@@ -13,7 +13,7 @@ const Notes = ({ id, text, date, handleDeleteNote, handleEditNote }) => {
   };
 
   const handleCancel = () => {
-    setEditedText(text);   // reset to original
+    setEditedText(text);   
     setIsEditing(false);
   };
   return (
@@ -27,7 +27,7 @@ const Notes = ({ id, text, date, handleDeleteNote, handleEditNote }) => {
 //   )
 <div className="notes-card">
       {isEditing ? (
-        // ── Edit Mode ──
+ 
         <textarea
           className="note-edit-input"
           value={editedText}
@@ -35,7 +35,7 @@ const Notes = ({ id, text, date, handleDeleteNote, handleEditNote }) => {
           autoFocus
         />
       ) : (
-        // ── View Mode ──
+
         <span className="note-text">{text}</span>
       )}
 
@@ -44,14 +44,14 @@ const Notes = ({ id, text, date, handleDeleteNote, handleEditNote }) => {
         <div className="note-actions">
           {isEditing ? (
             <>
-              {/* Save */}
+
               <MdCheck
                 onClick={handleSave}
                 className="save-icon"
                 size="1.3em"
                 title="Save"
               />
-              {/* Cancel */}
+  
               <MdClose
                 onClick={handleCancel}
                 className="cancel-icon"
@@ -61,14 +61,14 @@ const Notes = ({ id, text, date, handleDeleteNote, handleEditNote }) => {
             </>
           ) : (
             <>
-              {/* Edit */}
+        
               <MdEdit
                 onClick={() => setIsEditing(true)}
                 className="edit-icon"
                 size="1.3em"
                 title="Edit"
               />
-              {/* Delete */}
+    
               <MdDeleteForever
                 onClick={() => handleDeleteNote(id)}
                 className="delete-icon"

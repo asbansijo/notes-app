@@ -212,3 +212,19 @@
   cursor: pointer;
   color: black;
 }
+
+
+/* media Query */
+@media (max-width: 600px) {
+    .header {
+    padding: 20px 16px 16px;
+  }
+    .notes-grid {
+    grid-template-columns: 1fr;
+    padding: 16px 16px 0;
+  }
+
+    .search-wrap {
+    margin: 16px 16px 0;
+  }
+}
