@@ -216,6 +216,9 @@
 
 /* media Query */
 @media (max-width: 600px) {
+  .container {
+    width: 100%;
+}
     .header {
     padding: 20px 16px 16px;
   }
