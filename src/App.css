@@ -1,38 +1,214 @@
-.App {
-  text-align: center;
-}
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500&display=swap');
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+* { 
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0; }
+  
+  body { 
+    background: #0f0e0c;
+    color: #f1f1f1;
+   }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+  textarea:focus, input:focus { 
+    outline: none; 
   }
+  button {
+     cursor: pointer;
+    }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+          to   { opacity: 1; transform: translateY(0); }
+  }
+
+
+  .container{
+    width: 1280px;
+      padding: 0 20px;
+  margin: 0 auto;
+  }
+
+  /* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 32px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+  z-index: 1;
+}
+ 
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+ 
+.logo-text {
+  font-family: 'Fraunces', serif;
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+  color: #f5f0e8;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  .notes-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  padding: 24px 32px 0;
+
+}
+
+.new.notes-card {
+  background-color: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+.note-text-box{
+  border: none;
+  resize: none;
+  background-color: transparent;
+  color: #f5f0e8;
+}
+
+.note-text-box:focus{
+  outline:none;
+}
+
+.save-btn{
+    margin-top: 14 ;
+    background: #f5c842;
+    color: #0f0e0c;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-size: 14;
+    font-weight: 600;
+    font-family: 'DM Sans', sans-serif;
+    letter-spacing: 0.3px;
+    transition: opacity 0.15s;
+    cursor: pointer;
+}
+
+  /* ── Note Card ── */
+.notes-card {
+  border-radius: 16px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
+  gap: 14px;
+  animation: fadeUp 0.3s ease;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.25);
+  background-color: #fef9c3;
+  white-space: pre-wrap;
+}
+ 
+.note-text{
+  font-size: 15px;
+  line-height: 1.65;
+  color: #1a1a1a;
+  white-space: pre-wrap;
+  word-break: break-word;
+  flex: 1;
+}
+ 
+.note-footer {
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+ 
+.timestamp {
+  font-size: 11px;
+  color: rgba(0, 0, 0, 0.4);
+  font-variant-numeric: tabular-nums;
+}
+ 
+
+/* ── Search Bar ── */
+.search {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  margin: 20px 32px 0;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  padding: 10px 16px;
+  gap: 10px;
+}
+ 
+.search-icon {
+  font-size: 18px;
+  color: rgba(245, 240, 232, 0.4);
+}
+ 
+.search-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #f5f0e8;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+}
+ 
+.clear-btn {
+  background: none;
+  border: none;
+  color: rgba(245, 240, 232, 0.4);
+  font-size: 14px;
+  padding: 0 4px;
+}
+ 
+.clear-btn:hover {
+  color: #f5f0e8;
 }
 
-.App-link {
-  color: #61dafb;
+/* Edit textarea inside card */
+.note-edit-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  resize: none;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  min-height: 80px;
+  color: #000;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+
+.note-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.edit-icon {
+  cursor: pointer;
+  color: #555;
+}
+
+.edit-icon:hover {
+  color: #000;
+}
+
+.save-icon {
+  cursor: pointer;
+  color: green;
+}
+
+.cancel-icon {
+  cursor: pointer;
+  color: red;
+}
+
+.delete-icon {
+  cursor: pointer;
+  color: black;
 }
